@@ -1,0 +1,11 @@
+data/
+data_c/
+work/
+out/
+report/
+*.csv
+*.jsonl
+*.pkl
+*.docx
+*.pdf
+.DS_Store

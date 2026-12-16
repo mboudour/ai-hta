@@ -1,0 +1,7 @@
+dimcli
+pandas
+numpy
+scikit-learn
+statsmodels
+networkx
+pygraphviz

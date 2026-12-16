@@ -9,3 +9,5 @@ report/
 *.docx
 *.pdf
 .DS_Store
+*.zip
+reports/
